@@ -1,0 +1,64 @@
+.header {
+  margin: 3rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.searchBox span {
+  font-size: 1.5rem;
+  text-align: center;
+}
+.searchBox {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.searchBox input {
+  font-family: "IRANYekan";
+  border-radius: 1rem;
+  font-size: 1.5rem;
+  border: none;
+  outline: none;
+  background-color: #f4f3f3;
+  padding: 1rem 2rem;
+}
+
+.header button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  background-color: #f6f6f6;
+  outline: none;
+}
+
+.header button:hover {
+  cursor: pointer;
+}
+.icons {
+  display: flex;
+  gap: 3rem;
+}
+.icon {
+  font-size: 24px;
+  color: #636363;
+}
+
+.selectContacts {
+  display: flex;
+  gap: 0.5rem;
+}
+
+@media screen and (min-width: 768px) {
+  .header {
+    gap: 5rem;
+    margin-bottom: 5rem;
+  }
+  .searchBox input {
+    min-width: 500px;
+    padding: 1rem 3rem;
+    font-size: 1.7rem;
+  }
+}

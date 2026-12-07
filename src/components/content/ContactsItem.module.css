@@ -1,0 +1,19 @@
+p {
+  font-size: 1.6rem;
+}
+.changeContact {
+  display: flex;
+  gap: 1rem;
+}
+button {
+  font-family: "IRANYekan";
+}
+button:hover {
+  cursor: pointer;
+}
+
+@media screen and (min-width: 768px) {
+  p {
+    font-size: 1.7rem;
+  }
+}

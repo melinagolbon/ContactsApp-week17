@@ -1,0 +1,23 @@
+@font-face {
+  font-family: "IRANYekan";
+  src: url("./fonts/IRANYekanWebMedium.woff2") format("woff2");
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "IRANYekan";
+  color: #7c7c7c;
+  max-width: 1200px;
+  margin: auto;
+}
